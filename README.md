@@ -514,10 +514,10 @@ The project connects theoretical concepts from computer networks with an experim
 
 ---
 
+## 25. Poster
+![image_alt](https://github.com/Himavarshini-07/KLH_CSE_Y25_2026-27_CNNP_S1_team-no-2_WIFI-Latency/blob/main/Wired%20Ethernet%20vs%20Wi%E2%80%91Fi%20Latency%20Study.png?raw=true)
+
 <p align="center">
   <strong>Wired Ethernet and Wi-Fi Latency Comparison</strong><br>
   <sub>Measure the delay. Analyse the difference. Understand the network.</sub>
 </p>
-
-## 25. Poster
-![image_alt](https://github.com/Himavarshini-07/KLH_CSE_Y25_2026-27_CNNP_S1_team-no-2_WIFI-Latency/blob/main/Wired%20Ethernet%20vs%20Wi%E2%80%91Fi%20Latency%20Study.png?raw=true)
