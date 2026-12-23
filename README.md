@@ -1,3 +1,6 @@
+![image_alt](https://github.com/Himavarshini-07/KLH_CSE_Y25_2026-27_CNNP_S1_team-no-2_WIFI-Latency/blob/main/Wired%20and%20Wireless%20Latency%20Comparison.png?raw=true)
+
+
 # 🌐 Wired Ethernet and Wi-Fi Latency Comparison
 ### An Experimental Study of Network Delay, Stability, Jitter and Packet Loss
 
